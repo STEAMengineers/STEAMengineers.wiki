@@ -1,1 +1,0 @@
-# Sphinx of black quarts, judge my vow
