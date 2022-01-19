@@ -1,3 +1,3 @@
 Welcome to STEAMengine!
 
-[About]
+[[About]]
